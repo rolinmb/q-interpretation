@@ -274,7 +274,6 @@ literal_observer = Observer(
     {
         "physical": 2.0,
         "existential": 0.1,
-        "humorous": 0.1
     },
     resistance=0.5
 )
@@ -285,7 +284,6 @@ existential_observer = Observer(
     {
         "physical": 0.1,
         "existential": 2.0,
-        "humorous": 0.5
     },
     resistance=0.5
 )
